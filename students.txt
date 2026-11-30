@@ -1,0 +1,21 @@
+Registered Students
+
+1. Name: Hemanth
+Register Number: 101
+Event: Technical Fest
+
+2. Name: Rahul
+Register Number: 102
+Event: Cultural Fest
+
+3. Name: Kiran
+Register Number: 103
+Event: Sports Day
+
+4. Name: Arun
+Register Number: 104
+Event: Technical Fest
+
+5. Name: Akash
+Register Number: 105
+Event: Cultural Fest
